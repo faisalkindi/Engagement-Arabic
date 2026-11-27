@@ -1,0 +1,16 @@
+Engagement - Arabic Localization (Kindiboy)
+
+Game
+  Engagement © Trevor Parker (Trevor Games). This is an unofficial, free fan translation; it needs
+  your own copy of the game and contains none of its code or assets. The installer adds Arabic to
+  the copy on your PC and keeps the game's own file so Remove can put it back.
+
+Fonts
+  SST Arabic © Monotype GmbH, used under licence. Shipped inside the mod for in-game text only;
+  it may not be used or distributed outside the mod.
+  Alyamama (installer window): Copyright 2025 The Alyamama Project Authors
+  (https://github.com/Mestaratype/AlYamama), SIL Open Font License 1.1 - see Alyamama-OFL.txt.
+
+Software
+  Acorn 8.19.0 (https://github.com/acornjs/acorn), MIT licence - see acorn-LICENSE.txt. Shipped
+  inside the installer, which uses it to read the game's page before changing it.
